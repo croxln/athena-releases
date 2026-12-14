@@ -1,0 +1,7 @@
+{
+  "versionCode": 5,
+  "versionName": "2.3.0",
+  "forceUpdate": false,
+  "apkUrl": "https://github.com/croxln/athena-releases/releases/download/Updates/ClashAsistan-Athena-v2.3.0.apk",
+  "changelog": "• Hibrit Bulut DB (/cloud_players) — APK büyümeden tüm kullanıcılarla ortak büyüyen havuz\n• Bulanık Klan & OCR hata toleransı + Tam İsim öncelikli hızlı arama\n• Admin Uzaktan Yönetim (+7g/+30g ekle, cihaz banla/aç, genel duyuru)\n• Geçmiş deste yalnızca farklı deste varsa 4x2 gösterilir + Göz konumu düzenleyicide ayarlanır"
+}
