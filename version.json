@@ -1,7 +1,7 @@
 {
-  "versionCode": 5,
-  "versionName": "2.3.0",
+  "versionCode": 7,
+  "versionName": "2.5.0",
   "forceUpdate": false,
-  "apkUrl": "https://github.com/croxln/athena-releases/releases/download/Updates/ClashAsistan-Athena-v2.3.0.apk",
-  "changelog": "• Hibrit Bulut DB (/cloud_players) — APK büyümeden tüm kullanıcılarla ortak büyüyen havuz\n• Bulanık Klan & OCR hata toleransı + Tam İsim öncelikli hızlı arama\n• Admin Uzaktan Yönetim (+7g/+30g ekle, cihaz banla/aç, genel duyuru)\n• Geçmiş deste yalnızca farklı deste varsa 4x2 gösterilir + Göz konumu düzenleyicide ayarlanır"
+  "apkUrl": "https://github.com/croxln/athena-releases/releases/download/Updates/ClashAsistan-Athena-v2.5.0.apk",
+  "changelog": "• Büyü Hasarı & Kule Bitirme Rozeti eklendi (16. seviye birebir kule hasarları, konum/boyut & aç/kapat ayarı)\n• Panodan kopyalanan #TAG veya Paylaş ile tek dokunuşta profil açma eklendi\n• Yeni Athena logosu ve uygulama adı (Athena Clash Asistan)\n• Orijinal üstten açılan Android sistem bildirimleri ve sorunsuz uygulama içi güncelleme"
 }
