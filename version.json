@@ -1,7 +1,7 @@
 {
-  "versionCode": 8,
-  "versionName": "2.6.0",
+  "versionCode": 9,
+  "versionName": "2.6.1",
   "forceUpdate": false,
-  "apkUrl": "https://github.com/croxln/athena-releases/releases/download/Updates/ClashAsistan-Athena-v2.6.0.apk",
-  "changelog": "• Otomatik Kalabalık-Veritabanı (Crowd-Sync DB): Her maç, klan ve profil taramasında bulunan rakipler sessizce bulut havuzuna eklenir\n• Büyü Hasarı Rozeti 11/16 seviye kule hasarlarıyla güncellendi\n• Panodan #TAG / Paylaş ile anlık profil açma"
+  "apkUrl": "https://github.com/croxln/athena-releases/releases/download/Updates/ClashAsistan-Athena-v2.6.1.apk",
+  "changelog": "• Uygulama içi güncelleme indirme çökmesi düzeltildi\n• Otomatik Kalabalık-Veritabanı (Crowd-Sync DB): Her maç, klan ve profil taramasında bulunan rakipler sessizce bulut havuzuna eklenir\n• Büyü Hasarı Rozeti 11/16 seviye kule hasarlarıyla güncellendi\n• Panodan #TAG / Paylaş ile anlık profil açma"
 }
