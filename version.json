@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "2.6.1",
+  "versionCode": 10,
+  "versionName": "2.7.0",
   "forceUpdate": false,
-  "apkUrl": "https://github.com/croxln/athena-releases/releases/download/Updates/ClashAsistan-Athena-v2.6.1.apk",
-  "changelog": "• Uygulama içi güncelleme indirme çökmesi düzeltildi\n• Otomatik Kalabalık-Veritabanı (Crowd-Sync DB): Her maç, klan ve profil taramasında bulunan rakipler sessizce bulut havuzuna eklenir\n• Büyü Hasarı Rozeti 11/16 seviye kule hasarlarıyla güncellendi\n• Panodan #TAG / Paylaş ile anlık profil açma"
+  "apkUrl": "https://github.com/croxln/athena-releases/releases/download/Updates/ClashAsistan-Athena-v2.7.0.apk",
+  "changelog": "• Yeni Kraliyet Mavisi arayüz ve tüm ekranlarda tek tip genişleyen Clash Royale alt menüsü (Desteler | Liderlik | Ana Sayfa | Profil | Ayarlar)\n• Tam ekran P.E.K.K.A. Profil Odası (Kupa, UC Madalyon, Klan bilgisi, Favori Ekleme ve birebir ahşap-altın butonlar)\n• Tüm profil fotoğrafları ücretsiz; çerçeveler abonelik/kripto/başarım ile açılır\n• Gerçek kripto logolu Cüzdan penceresi, canlı #1 UC Meta Destesi, Akıllı Bildirimler ve gerçek UC (Dünya/TR) Liderlik Tablosu"
 }
